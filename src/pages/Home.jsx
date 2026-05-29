@@ -6,14 +6,16 @@ import decorate from '../assets/decorate.png'
 import decoFlowers from '../assets/decorate_flower.png'
 import hat from '../assets/hat.png'
 import smileIcon from '../assets/smiley_icon.png'
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import BookCanvas from "../components/BookCanvas";
 import SmallLetter from "../components/SmallLetter";
 import orihime from "../assets/sindhu.jpg";
 
 const Home = () => {
     // ------------------- Hooks 
-    const [Active, SetActive] = useState(true)
+   const [Active, SetActive] = useState(true)
+   
+   
 
     useEffect(() => {
         let datetxt = "31 May";
@@ -46,6 +48,7 @@ const Home = () => {
             }, 100);
         }, 12000);
     }, []);
+
 
 
     return (
@@ -84,6 +87,7 @@ const Home = () => {
                         <div className="date__of__birth">
                             <span></span>
                         </div>
+                        
 
                         <div className="btn flex md:gap-2 md:flex-row flex-col">
                             <button onClick={() => SetActive(!Active)} id="btn__letter">
@@ -94,6 +98,7 @@ const Home = () => {
                                     </svg>
                                     Click Here Sindhu 
                                 </div>
+                                
                             </button>
                             <div id="FromRexon">
                                 <Link to={'/love-letter'} className="flex items-center gap-2 md:text-[1rem] text-sm">
@@ -109,6 +114,14 @@ const Home = () => {
                                     From Yours Manoj
                                 </Link>
                             </div>
+                            <div id="FromRexon">
+    <Link
+        to={'/video-message'}
+        className="flex items-center gap-2 md:text-[1rem] text-sm"
+    >
+        🎥 Click Here To Feel My Presence Beside You 🤍
+    </Link>
+</div>
                         </div>
                     </div>
 

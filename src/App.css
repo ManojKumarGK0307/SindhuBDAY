@@ -999,3 +999,59 @@ body {
     animation: popInAndFloat 1.0s ease-out 16.0s forwards;
     transform: translateY(310px);
 }
+
+.countdown-box{
+    margin-top:20px;
+    padding:12px 20px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 25px rgba(255,105,180,.2);
+}
+
+
+.countdown-box{
+    margin-top:20px;
+    padding:12px 20px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 25px rgba(255,105,180,.2);
+}
+
+.countdown-box{
+    margin-top:20px;
+    padding:12px 20px;
+
+    background:rgba(255,255,255,.25);
+
+    backdrop-filter:blur(15px);
+
+    border:2px solid rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 25px rgba(255,105,180,.2);
+}
+

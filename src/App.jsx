@@ -7,25 +7,35 @@ import Layout from './layout/Layout'
 import Home from './pages/Home'
 import LoveLetter from './pages/LoveLetter'
 import Test from './pages/Test'
+import VideoPage from './pages/VideoPage'
 import OpeningAnimation from './components/OpeningAnimation'
+import FinalPage from './pages/FinalPage'
 
 const App = () => {
 
   const MyRoute = createBrowserRouter(createRoutesFromElements(
     <Route>
       <Route path='/' element={<Layout />}>
+
         <Route index element={<Home />}></Route>
+
         <Route path='love-Letter' element={<LoveLetter />}></Route>
+
+        <Route path='video-message' element={<VideoPage />}></Route>
+
+        <Route path='final-message' element={<FinalPage />}></Route>
+
         <Route path='test' element={<Test />}></Route>
+
       </Route>
     </Route>
   ))
 
 
-  // ------------------Cake loader 
+  // ------------------Cake loader
   const [loading, setLoading] = useState(true);
   const [showContent, setShowContent] = useState(false);
-  const [animateOut, setAnimateOut] = useState(false); // New state for animation
+  const [animateOut, setAnimateOut] = useState(false);
 
   useEffect(() => {
     const handlePageLoad = () => {
@@ -46,7 +56,7 @@ const App = () => {
   return (
     <>
       {
-        loading && <OpeningAnimation animateOut={animateOut}/>
+        loading && <OpeningAnimation animateOut={animateOut} />
       }
       {
         showContent && <RouterProvider router={MyRoute} />
